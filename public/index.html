@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PMI QUEST PRO</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="topbar">
+<h1>🎮 PMI QUEST PRO</h1>
+</div>
+
+<div class="container">
+
+<div id="board"></div>
+
+<div class="panel">
+
+<h2>👥 Jogadores</h2>
+
+<input id="p1" placeholder="Jogador 1">
+<input id="p2" placeholder="Jogador 2">
+<input id="p3" placeholder="Jogador 3">
+<input id="p4" placeholder="Jogador 4">
+
+<button id="startGame">
+🚀 Iniciar Partida
+</button>
+
+<hr>
+
+<h2 id="turno"></h2>
+
+<div id="dice">
+🎲
+</div>
+
+<button id="rollBtn">
+Jogar Dado
+</button>
+
+<h2 id="resultado"></h2>
+
+<div id="questionBox"></div>
+
+<hr>
+
+<h2>🏆 Ranking</h2>
+
+<div id="ranking"></div>
+
+</div>
+
+</div>
+
+<div id="victoryScreen">
+
+<h1 id="winnerText"></h1>
+
+<button onclick="location.reload()">
+
+🔄 Jogar Novamente
+
+</button>
+
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+
+<script src="game.js"></script>
+
+</body>
+</html>
